@@ -17,9 +17,7 @@ Docker: Contêineres para facilitar o desenvolvimento e implantação.
 
 👩‍💻 Autoras
 
-Kelly Oliveira
-Raquel Fernandes
-Jucelaine Teles
+Kelly Oliveira, Raquel Fernandes e Jucelaine Teles
 
 
 
