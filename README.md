@@ -15,9 +15,12 @@ Maven: Gerenciador de dependências e automação de builds.
 Docker: Contêineres para facilitar o desenvolvimento e implantação.
 
 
-👩‍💻 Autora
+👩‍💻 Autoras
 
 Kelly Oliveira
+Raquel Fernandes
+Jucelaine Teles
+
 
 
 📦 Pré-requisitos
